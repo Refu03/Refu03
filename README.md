@@ -18,20 +18,21 @@
 
 I am an **Actuarial Science** undergraduate at **Universiti Malaya** (Faculty of Science, Institute of Mathematical Sciences) focused on the intersection of **financial mathematics, quantitative research, systematic backtesting, and developer tooling**.
 
-- **Financial Mathematics & Derivatives:** Analytical Black-Scholes-Merton pricing & Greeks, implied volatility solvers, Cox-Ross-Rubinstein binomial lattices, and antithetic Monte Carlo simulation
+- **Financial Mathematics & Derivatives:** Analytical Black-Scholes-Merton pricing & Greeks, implied volatility solvers, Cox-Ross-Rubinstein binomial lattices, Heston stochastic volatility smile, and antithetic Monte Carlo simulation
 - **Portfolio Risk & Econometrics:** Historical VaR/CVaR, Sharpe/Sortino, maximum drawdown, minimum-variance allocation, AR(1) OLS diagnostics, and causal EWMA volatility
-- **Systematic Trading Infrastructure:** Rule-based Expert Advisors, custom indicators, and automated backtesting workflows in **MQL5 (MetaTrader 5)**, **Pine Script v6 (TradingView)**, and **Python**
-- **AI & Research Tooling:** Custom **Model Context Protocol (MCP)** servers, local RAG workflows, and reproducible LaTeX/KaTeX study pipelines
+- **Systematic Trading Infrastructure:** Rule-based Expert Advisors, custom indicators, no-lookahead verification, Deflated Sharpe Ratio, and automated backtesting workflows in **MQL5 (MetaTrader 5)**, **Pine Script v6 (TradingView)**, and **Python**
+- **AI & Research Tooling:** Custom **Model Context Protocol (MCP)** servers, multi-agent CLI orchestration, local RAG workflows, and reproducible LaTeX/KaTeX study pipelines
 
 ---
 
 ### Featured Repositories
 
-| Repository | Description | Stack |
-| :--- | :--- | :--- |
-| [**`quant-lab`**](https://github.com/Refu03/quant-lab) | Tested Python library for Black-Scholes-Merton pricing & Greeks, CRR binomial trees, antithetic Monte Carlo, portfolio risk (VaR/CVaR, min-variance), and AR(1)/EWMA econometrics — with CI and reproducible figures. | `Python` `NumPy` `SciPy` `pandas` `Matplotlib` `pytest` |
-
-*(Additional sanitized repositories for systematic MQL5/Pine Script backtesting infrastructure and MCP developer tooling are being prepared for public release.)*
+| Repository | Description | Stack | CI |
+| :--- | :--- | :--- | :--- |
+| [**`quant-lab`**](https://github.com/Refu03/quant-lab) | Tested Python library for Black-Scholes-Merton pricing & Greeks, CRR binomial trees, Heston stochastic volatility smile, antithetic Monte Carlo, VaR/CVaR, and AR(1)/EWMA econometrics — with reproducible figures. | `Python` `NumPy` `SciPy` `pandas` `Matplotlib` `pytest` | [![CI](https://github.com/Refu03/quant-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Refu03/quant-lab/actions/workflows/ci.yml) |
+| [**`mt5-auto-quant`**](https://github.com/Refu03/mt5-auto-quant) | Autonomous quantitative trading research & MQL5 / Pine Script / Python backtesting pipeline with causal no-lookahead checks, Deflated Sharpe Ratio, 1.5× cost stress testing, and untouched holdout guards. | `MQL5` `Pine Script` `Python` `MetaTrader 5` `pytest` | [![CI](https://github.com/Refu03/mt5-auto-quant/actions/workflows/ci.yml/badge.svg)](https://github.com/Refu03/mt5-auto-quant/actions/workflows/ci.yml) |
+| [**`um-spectrum-moodle-mcp`**](https://github.com/Refu03/um-spectrum-moodle-mcp) | Read-only TypeScript MCP server for Moodle LMS (38+ tools, SSRF guards, PDF/PPTX/DOCX/XLSX extraction), Next.js study web app, and 20 validated study skills. | `TypeScript` `MCP` `Next.js` `Zod` `Vitest` | [![CI](https://github.com/Refu03/um-spectrum-moodle-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Refu03/um-spectrum-moodle-mcp/actions/workflows/ci.yml) |
+| [**`career-agent`**](https://github.com/Refu03/career-agent) | Local-first AI career strategy, software engineering & quantitative finance workspace with TypeScript CLI orchestrator, 20 specialist skills, `PreToolUse` safety hook, and Python `quant_lab`. | `TypeScript` `Python` `MCP` `Vitest` `pytest` | [![CI](https://github.com/Refu03/career-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Refu03/career-agent/actions/workflows/ci.yml) |
 
 ---
 
@@ -39,7 +40,7 @@ I am an **Actuarial Science** undergraduate at **Universiti Malaya** (Faculty of
 
 - **Quantitative & Scientific:** `Python` · `NumPy` · `SciPy` · `pandas` · `Matplotlib` · `pytest` · `uv` · `LaTeX`
 - **Trading & Backtesting:** `MQL5` · `MetaTrader 5` · `Pine Script v6` · `TradingView`
-- **Systems & AI Engineering:** `TypeScript` · `Node.js` · `Git` · `GitHub Actions` · `Model Context Protocol (MCP)` · `LanceDB` · `ChromaDB` · `Ollama`
+- **Systems & AI Engineering:** `TypeScript` · `Node.js` · `Next.js` · `Git` · `GitHub Actions` · `Model Context Protocol (MCP)` · `LanceDB` · `ChromaDB` · `Ollama`
 
 ---
 
@@ -48,4 +49,4 @@ I am an **Actuarial Science** undergraduate at **Universiti Malaya** (Faculty of
 - **LinkedIn:** [linkedin.com/in/aref-farourke](https://www.linkedin.com/in/aref-farourke/)
 - **Location:** Kuala Lumpur, Malaysia
 
-> *Disclaimer: Quantitative finance and mathematical modelling repositories on this profile are educational and research implementations — they do not constitute financial or investment advice.*
+> *Disclaimer: Quantitative finance, algorithmic trading, and mathematical modelling repositories on this profile are educational and research implementations — they do not constitute financial or investment advice.*
